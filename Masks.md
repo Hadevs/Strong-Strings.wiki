@@ -10,7 +10,7 @@ That's all. So, with `"?????"` we can say, that any word with 5 characters corre
 `"*"`, `"*****"`, `"**********"` - This masks same. And absolutely any word corresponds to them.
 
 And you can use in **Swift** like this:
-`"Hello"`.corresponds(to: "*?????*") // true`
-`"Hello"`.corresponds(to: "Hell?") // true`
-`"Hello"`.corresponds(to: "Zell?") // false`
-`"Hello"`.corresponds(to: "*ell?") // true`
+`"Hello"`.corresponds(to: "*?????*") // true`\n
+`"Hello"`.corresponds(to: "Hell?") // true`\n
+`"Hello"`.corresponds(to: "Zell?") // false`\n
+`"Hello"`.corresponds(to: "*ell?") // true`\n
